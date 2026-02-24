@@ -1,4 +1,8 @@
 # 2048
+  * Шмакова Ирина Дмитриевна
+  * K3343
+  * [Видеодемонстрация приложения](https://1drv.ms/v/c/5dcee79af1aeaac2/IQCTZxHdY4ryQ4rQ8iekDjrRAchbwi4o1mZfxj3sXSklD_U?e=8OJOgD)
+  * [Деплой проекта](https://ireneshmakova.github.io/WEB2025Q26LB3/)
 
 ## Задача
 Необходимо создать веб-версию игры 2048, где пользователь должен иметь возможность:
