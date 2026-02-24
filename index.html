@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>2048 игра</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>2048</h1>
+            <div class="score-container">
+                <div class="score-label">Счёт</div>
+                <div class="score-value" id="score">0</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn" id="newGameBtn">Новая игра</button>
+            <button class="btn" id="undoBtn">Отмена</button>
+            <button class="btn" id="leaderboardBtn">Рекорды</button>
+        </div>
+
+        <div class="game-board">
+            <div class="grid-container" id="grid-container">
+                <!-- Грид 4x4 будет создан динамически через JS -->
+            </div>
+            <div class="tile-container" id="tile-container">
+                <!-- Плитки будут добавляться динамически -->
+            </div>
+        </div>
+
+        <div class="mobile-controls">
+            <button class="mobile-btn" id="moveUp">↑</button>
+            <div class="mobile-row">
+                <button class="mobile-btn" id="moveLeft">←</button>
+                <button class="mobile-btn" id="moveDown">↓</button>
+                <button class="mobile-btn" id="moveRight">→</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно окончания игры -->
+    <div class="modal" id="gameOverModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="gameOverMessage">Игра окончена!</h2>
+            </div>
+            <div class="modal-body">
+                <div class="save-score" id="saveScoreSection">
+                    <input type="text" id="playerName" placeholder="Введите ваше имя" maxlength="20">
+                    <button class="btn" id="saveScoreBtn">Сохранить результат</button>
+                </div>
+                <div class="score-saved hidden" id="scoreSavedSection">
+                    <p>Ваш рекорд сохранен!</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn" id="playAgainBtn">Играть заново</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно таблицы рекордов -->
+    <div class="modal" id="leaderboardModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Таблица рекордов</h2>
+            </div>
+            <div class="modal-body">
+                <table class="leaderboard-table" id="leaderboardTable">
+                    <thead>
+                        <tr>
+                            <th>Имя</th>
+                            <th>Очки</th>
+                            <th>Дата</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leaderboardBody">
+                        <!-- Данные будут добавлены динамически -->
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer">
+                <button class="btn" id="closeLeaderboardBtn">Закрыть</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
